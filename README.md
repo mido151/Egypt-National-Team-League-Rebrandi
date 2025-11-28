@@ -27,4 +27,8 @@ The project covers kit design, logos, visual identity, social media assets, scor
 - **Technical Skills** → some deliverables like scoreboard design or motion graphics require advanced tools and skills that not every member may fully master.  
 - **Asset Standardization** → ensuring that all elements (kits, trophies, logos, league branding) share one consistent style and identity without looking disconnected.  
 - **Team Coordination** → as a team of 5 members, dividing tasks fairly and keeping progress aligned can be challenging.  
-- **Feedback Loop** → design revisions take time, and different creative opinions may slow down decision-making.  
+- **Feedback Loop** → design revisions take time, and different creative opinions may slow down decision-making.
+
+
+##  Project Drive Link : 
+https://drive.google.com/drive/folders/1CoeqbEvNSicnWme4I0e6XZyq3cMiF-PV?usp=sharing
